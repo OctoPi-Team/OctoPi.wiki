@@ -9,4 +9,4 @@
 Steps to deploy the Application
 1. make sure the local version of the project is the desired one and that all dependencies are installed
 2. run `npm run build` to generate the static output code
-3. login to cloud foundry `cf login` and deploy with `cf push`
+3. log into cloud foundry `cf login` and deploy with `cf push`
