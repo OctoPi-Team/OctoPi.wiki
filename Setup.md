@@ -9,7 +9,7 @@
 
 
 ## Bug Fixes
-### fix for broken pipe error
+### broken pipe error
 `sudo apt-get -f install`  
 `sudo dpkg -i --force-overwrite <filename shown in error>`
 
