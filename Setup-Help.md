@@ -19,3 +19,8 @@
 # Running the Project
 
 - with `npm start` you can start the project
+
+# Create new React-App with TypeScript and Three.js
+
+- `npx create-react-app my-app --template typescript`
+- `npm install three @react-three/fiber`

@@ -1,6 +1,6 @@
 # React
 
-React Developer Tools [Broser Extension](https://react.dev/learn/react-developer-tools)  
+React Developer Tools [Browser Extension](https://react.dev/learn/react-developer-tools)  
 Helps with debugging in the browser
 
 # Three.js
