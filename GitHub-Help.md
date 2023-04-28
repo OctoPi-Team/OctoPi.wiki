@@ -11,7 +11,7 @@
 
 # Login to GitHub from Terminal
 
-1. `git config --global user.name "<your username"`
+1. `git config --global user.name "<your username>"`
 2. `git config --global user.email "<your e-mail>"`
 3. Then you will have to generate a personal access token to login
 4. On GitHub go to settings / developer settings / personal access token and generate a new token
