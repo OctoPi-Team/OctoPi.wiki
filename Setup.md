@@ -8,8 +8,7 @@
 * `ctrl + shift + c` opens the dev tools in the browser when react blocks it
 
 
-## Possible fixes with installation problems
-
+## Bug Fixes
 ### fix for broken pipe error
 `sudo apt-get -f install`  
 `sudo dpkg -i --force-overwrite <filename shown in error>`
