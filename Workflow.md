@@ -1,17 +1,11 @@
 # Commit Guidelines and Pipeline
 ## Install and Config
 
-### Prettier:
-
-`npm install --save-dev --save-exact prettier`
-
-Vscode : https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode
-
-### ESLint
-
-`npm install prettier-eslint eslint-config-prettier eslint-plugin-prettier --save-dev`
-
-VScode : https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint
+`npm install`
+  
+Vscode : https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode   
+  
+VScode : https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint  
 
 ### pre-commit
 
@@ -22,15 +16,11 @@ write into git-pre-commit file : `pre-commit install`
 
 ### Prettier
 
-Vollständige app : `npx prettier --write .`  
-Wenn es zu lange dauert dann directory : `npx prettier --write app/`  
-Oder file : `npx prettier --write app/test.js`
-
+Vollständige app : `npm run format` 
+  
 ### ESLint
 
-lint : npm run lint:fix
-
-VSCode: if you dont see any errors in `Terminal/New Terminal -> Problems` enter `npx prettier --write .`
+lint : `npm run lint`
 
 ### pre-commit
 
