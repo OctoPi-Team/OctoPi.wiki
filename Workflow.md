@@ -16,7 +16,12 @@ write into git-pre-commit file : `pre-commit install`
 
 ### Prettier
 
-Vollständige app : `npm run format` 
+Complete app : `npm run format`
+
+### Use Prettier on every Save
+
+1. VSCode Settings -> Format on Save activate
+2. In VSCode Command(Strg) + Shift + P -> Format Document
   
 ### ESLint
 
