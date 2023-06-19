@@ -11,11 +11,11 @@ https://codesandbox.io/s/peaceful-sara-39x28p?file=/public/index.html
 
 ---
 
-# Depricated
+# Deprecated
 
 ## [SAP CDS (Cloud Application Programming Model)](https://cap.cloud.sap/docs/)
 
-is used as the backend in combination with express as api  
+Is used as the backend in combination with express as api  
 [good entrypoint to start with](https://cap.cloud.sap/docs/get-started/)  
 [another good starting point](https://developers.sap.com/mission.cp-starter-extensions-cap.html)  
 [sap-cap example projects](https://github.com/SAP-samples/cloud-cap-samples)  
