@@ -1,4 +1,4 @@
-Welcome to the OctoPi wiki!
+## Welcome to the OctoPi wiki!
 
 This is the place for our Technical Documentation and Help Guides which can be used by Developers to assure the application is understood.
 
