@@ -1,1 +1,6 @@
 Welcome to the OctoPi wiki!
+
+This is the place for our Technical Documentation and Help Guides which can be used by Developers to assure the application is understood.
+
+In addition to the documentation you can find here the program is documented in the code (for geometry calculations etc. ...) and we have a formal Architecture document where we outline different Architectural Decisions as well a define our scope and components. (LINK)
+
