@@ -6,7 +6,7 @@ The loading Time as we experienced gets more than cut in half by using glb inste
 ## If using .obj Files
 
 .obj files can be created and exported with almost every 3D Program. Therefore we use them in oour pipeline.
-We use Womb.
+We use Womb to create our 3D Models.
 
 The Exported .obj files can be placed anywhere inside the /public folder.
 We prefer to place each Model in its own Folder.
@@ -37,3 +37,6 @@ and the .mtl file can stay the same when the pngs aren't renamed
 use the `convert_script.sh` to convert all .obj files inside a given folder to .glb or .gltf
 for all files run `convert_script.sh public`
 for only a specific file or folder `convert_script.sh public/Folder/object.obj`
+
+
+The convert_script uses the obj2gltf and gltf-pipeline tools to convert and draco-compress the object files which than can be loaded with the DracoLoader.
