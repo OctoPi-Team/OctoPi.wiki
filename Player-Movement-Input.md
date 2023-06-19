@@ -5,7 +5,7 @@ Is fairly simple. We use the prebuild `react-joystick-component`. It interacts w
 
 
 # Free-Touch
-Is the most advaned and most intuitive version. It uses The vector from the Player to the touch event to move the player into that direction just like the joystick does.
+Is the most advanced and most intuitive version. It uses the vector from the Player to the touch event to move the player into that direction, just like the joystick does.
 
 # Keyboard
-For development and usage at the PC we also included Movement with the Keyboard by allowing the user to move with the arrow keys. The 8 direction that can be composed from the 4arrow keys are than translated into movement vectors just like in the other two options.
+For development and usage at the PC we also included movement with the keyboard by allowing the user to move with the arrow keys. The 8 directions that can be composed with the 4 arrow keys are then translated into movement vectors, just like in the other two options.
